@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "topic": "Buy milk",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "topic": "Finish todo app",
+    "completed": true
+  }
+]
